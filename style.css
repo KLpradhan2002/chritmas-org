@@ -1,0 +1,512 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.shopnow{
+    border:none;
+    height: 40px;
+    width: 100%;
+    background-color:rgb(6, 94, 6);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: small;
+}
+.hero-page{
+    background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url(./assets/chrismas.webp);
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    /* position:relative; */
+    /* top: 0; */
+}
+.navbar{
+    border-bottom: solid 1px white;
+    height: 80px;
+    width: 100%;
+    position: sticky;
+    top:0 ;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    z-index: 1000;
+}
+.navbar:hover{
+    background-color: white;
+    color: black;
+}
+.nav-logo{
+    background-image: url(./assets/chrismaslogo.avif);
+    height: 70px;
+    width: 150px;
+    background-position: center;
+    background-size:80%;
+    background-repeat: no-repeat;
+    position: absolute;
+    margin-left: 30px;
+}
+.nav-left{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.nav-list{
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 180px;
+    list-style: none;
+    gap: 20px;
+    cursor: pointer;
+}
+.border{
+    box-sizing: border-box;
+    padding:35px 0 35px 0;
+}
+.border:hover{
+    border-bottom: solid 2px rgba(0, 0, 0, 0.795) ;
+}
+.nav-right{
+    margin-right: 50px;
+    cursor: pointer;
+}
+.hero-para{
+    position: absolute;
+    top: 75%;
+    left: 5%;
+    color: white;
+}
+.first-p{
+    font-size: 25px;
+}
+.second-p{
+    margin-top: 5px;
+    font-size: 50px;
+}
+.button{
+    height: 40px;
+    width: 200px;
+    margin-top: 20px;
+    background-color:rgb(101, 85, 44);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.mid1-section{
+    background-color: rgb(48, 48, 143);
+}
+.mid-1{
+    color: white;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 200px 50px 200px;
+}
+.mid-1 h1{
+    font-size: 40px;
+    font-weight: 200;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mid-1 h3{
+    margin: 2% 23% 2% 23%;
+    text-align: center ;
+}
+.mid1-p1{
+    color:rgba(255, 255, 255, 0.6);
+    margin: 2% 22% 2% 22%;
+    text-align: center ;
+    font-size: 15px;
+}
+.mid1-p2{
+    color:rgba(255, 255, 255, 0.6);
+    margin: 2% 22% 2% 22%;
+    text-align: center ;
+    font-size: 15px;
+}
+.mid2-section{
+    display: grid;
+    grid-template-columns: auto auto;
+    padding: 2% 10% 2% 10%;
+    column-gap: 20px;
+}
+.youtube{
+    width: 600px;
+    height:400px;
+    
+}
+.mid-2 h1{
+    color: rgb(186, 39, 39);
+}
+.mid-2 p:nth-child(2){
+    margin-top: 20px;
+    font-weight: 700;
+}
+.mid-2 p:nth-child(3){
+    margin-top: 20px;
+}
+.mid-2 p:nth-child(4){
+    margin-top: 20px;
+}
+.mid-2 p:nth-child(5){
+    margin-top: 20px;
+}
+.mid-2 p:nth-child(6){
+    margin-top: 20px;
+}
+.mid2-foot{
+    display:grid;
+    grid-template-columns: auto auto auto;
+    margin:20px 0 10px 50px;
+    column-gap: 50px;
+
+}
+.mid2-foot span{
+    font-size: 30px;
+    color: rgb(193, 169, 48);
+}
+/* section 3 */
+.mid3{
+    background-color: rgb(6, 94, 6);
+    padding-bottom: 50px;
+}
+.mid3 h1{
+    display: flex;
+    justify-content: center;
+    padding-top: 40px ;
+    font-size: 45px;
+    font-weight: 200;
+    color: white;
+    text-decoration:rgb(160, 122, 27) underline 2px;
+}
+.v1{
+    background-image: url(./assets/chrismasdetaikls1.webp);
+    border: solid 4px rgb(160, 122, 27);
+    width: 250px;
+    height: 250px;
+    background-position: center;
+    background-size: cover;
+}
+.v2{
+    background-image: url(./assets/crismasdetails2.webp);
+    border: solid 4px rgb(160, 122, 27);
+    width: 250px;
+    height: 250px;
+    background-position: center;
+    background-size: cover;
+}
+.v3{
+    background-image: url(./assets/crismasdetails3.webp);
+    border: solid 4px rgb(160, 122, 27);
+    width: 250px;
+    height: 250px;
+    background-position: center;
+    background-size: cover;
+}
+.v4{
+    background-image: url(./assets/crismasdetails4.png);
+    border: solid 4px rgb(160, 122, 27);
+    width: 250px;
+    height: 250px;
+    background-position: center;
+    background-size: cover;
+}
+.viewall{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    justify-content: center;
+    padding: 5% 5% 5% 10%;
+    gap: 20px;
+}
+.view-h1{
+    
+    font-size:25px;
+    font-weight: 600;
+    text-align: left;
+    color: white;
+    margin: 20px 0 20px 0;
+}
+.viewimg{
+    color: rgba(255, 255, 255, 0.5);
+}
+.view-btn{
+    /* background-color: rgb(160, 122, 27); */
+    background: linear-gradient(90deg,
+               #a07a1b 0%,
+               #ffb100 50%,
+               transparent 100%);
+    width: 150px;
+    height: 50px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    margin: 0 49% 0 49% ;
+    background-position: 200%;
+    transition: background-position 0.5s ease-in-out,border 0.3s ease;
+}
+.view-btn:hover{
+    background-position: right;
+    border: 2px solid #a07a1b;
+    color: #a07a1b;
+}
+/* mid-4 section............ */
+
+.mid4{
+    background-color: rgb(48, 48, 143);
+}
+.mid4-h1{
+    font-size: 45px;
+    display: flex;
+    padding-top: 30px;
+    justify-content: center;
+    color: white;
+}
+.mid4-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+}
+.mid4-img{
+    background-image: url(./assets/mid4picture.jpg);
+    width: 500px;
+    height: 500px;
+    background-position: center;
+    background-size: cover;
+}
+.mid4-para{
+    width: 500px;
+    height: 500px;
+    background-color: white;
+}
+.mid4-para p:nth-child(1){
+    font-size:20px ;
+    font-weight: 600;
+    padding: 60px 50px 20px 50px;
+}
+.mid4-para p:nth-child(2){
+    font-size: 15px;
+    padding: 10px 50px 5px 50px;
+}
+.mid4-para p:nth-child(3){
+    font-size:16px ;
+    font-weight: 600;
+    padding: 10px 50px 5px 50px;
+}
+.mid4-para p:nth-child(4){
+    font-size:15px ;
+    padding: 1px 50px 20px 50px;
+}
+.mid4-para p:nth-child(5){
+    font-size:16px ;
+    font-weight: 600;
+    padding: 1px 50px 5px 50px;
+}
+.mid4-para p:nth-child(6){
+    font-size:15px ;
+    padding: 0px 50px 2px 50px;
+}
+.goldenborder{
+    width: 100%;
+    height: 10px;
+    background-color: #a07a1b;
+}
+.mid5{
+    background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url(./assets/mid5img.jpg);
+    width: 100%;
+    height: 60vh;
+    background-position: center;
+    background-size: cover;
+}
+.mid6-h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top:70px ;
+    font-size: 45px;
+}
+.jio-logo{
+    background-image: url(./assets/jiologo.png);
+    width: 160px;
+    height: 160px;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    margin: 5% 30% 5% 45%;
+}
+.mid7{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.shop-now{
+    width: 50%;
+    height: 90vh;
+    background-color: rgb(6, 94, 6);
+}
+.mid7-img{
+    background-image: url(./assets/giftight.png);
+    width: 50%;
+    height: 90vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.shop-now-content{
+    margin: 20% 7% 0 25%;
+    /* display:; */
+    color: white;
+}
+.shop-now-logo{
+background-image: url(./assets/gift_-_Copy_100x.png);
+width: 150px;
+height: 100px;
+background-position: center;
+background-repeat: none;
+background-size: cover;
+}
+.shop-now-para p:nth-child(1){
+    font-size: 28px;
+    margin: 20px 0 20px 0;
+}
+.shop-now-btn{
+    width: 150px;
+    height: 45px;
+    background-color: #a07a1b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+/* mid7--------------- */
+
+.mid8{
+    width: 100%;
+    height: 60vh;
+    background-color: rgba(14, 14, 148, 0.745);
+    display: grid;
+    grid-template-columns: auto;
+    color: white;
+}
+.mid8-para{
+    margin: 5% 20% 0 20%;
+    text-align: center;
+}
+.mid8 p:nth-child(2){
+    text-align: center;
+}
+.mid9{
+    width: 100%;
+    height: 115vh;
+}
+.mid9-content{
+    display: grid;
+    grid-template-columns: auto auto;
+}
+.mid9-logo{
+    background-image: url(./assets/Surreal-global-logo_400x.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 700px;
+    width: 700px;
+}
+.mid9-para{
+    margin: 25% 12% 0 10%;
+}
+.mid9-para h1{
+    color: rgb(186, 39, 39);
+    font-size: 25px;
+}
+.mid9-para p{
+    margin-top: 20px;
+    font-size: 16px;
+    line-height:23px;
+}
+.mid9-btn{
+    width: 200px;
+    height: 50px;
+    color:white;
+    background-color:rgba(160, 122, 27, 0.652);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+.mid9-line{
+    /* border: #a07a1b 1px solid; */
+    color: #a07a1b;
+    width:80%;
+    margin: auto ;
+    margin-top: 20px;
+}
+.footer{
+    width: 100%;
+    height: 90vh;
+    background-color: rgb(8, 146, 77);
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    padding:5% 5% 5% 7%;
+    column-gap: 10vw;
+}
+.shop-foot li{
+    color: rgba(255, 255, 255, 0.777);
+    line-height: 35px;
+    list-style: none;
+}
+
+.event-foot li{
+    color: rgba(255, 255, 255, 0.837);
+    line-height: 35px;
+    list-style: none;
+    cursor: pointer;
+}
+.event-foot li:hover{
+    color:#ffb100 ;
+}
+.customer-foot li{
+    color: rgba(255, 255, 255, 0.778);
+    line-height: 35px;
+    list-style: none;
+}
+.subscribe-foot{
+    color: rgba(255, 255, 255, 0.778);
+    line-height: 45px;
+    list-style: none;
+}
+.subscribe-foot input{
+    width: 300px;
+    height: 50px;
+    background-color: transparent;
+    border: 2px solid rgb(160, 122, 27);
+    padding-left: 15px;
+    margin-top: 20px;
+}
+.subscribe-foot input::placeholder{
+    color: white;
+    cursor: pointer;
+}
+.subscribe-btn{
+    width: 150px;
+    height: 50px;
+    background-color: #a07a1b;
+    margin-top: 20px;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+}
+
+/* responsive------------ */
